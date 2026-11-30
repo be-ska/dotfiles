@@ -1,0 +1,61 @@
+<graphs>
+    <graph name='Align/POSN'>
+        <description>Actual position vs desired in North direction</description>
+        <expression>PSCN.PN PSCN.TPN</expression>
+    </graph>
+    <graph name='Align/POSE'>
+        <description>Actual position vs desired in East direction</description>
+        <expression>PSCE.PE PSCE.TPE</expression>
+    </graph>
+    <graph name='Align/POSAlt'>
+        <description>Barometer altitude vs desired</description>
+        <expression>CTUN.Alt CTUN.DAlt</expression>
+    </graph>
+    <graph name='Align/POSError'>
+        <description>Position error</description>
+        <expression>sqrt((PSCE.PE-PSCE.TPE)**2+(PSCN.PN-PSCN.TPN)**2)</expression>
+    </graph>
+    <graph name='Align/Land1'>
+        <description>Land 1</description>
+        <expression>PSCE.PE PSCE.TPE PSCN.PN PSCN.TPN CTUN.Alt</expression>
+    </graph>
+    <graph name='Align/Land2'>
+        <description>Land 2</description>
+        <expression>ATT.Roll ATT.Pitch</expression>
+    </graph>
+    <graph name='Align/Land3'>
+        <description>Land 3</description>
+        <expression>VIBE[0].VibeX VIBE[0].VibeY VIBE[0].VibeZ</expression>
+    </graph>
+    <graph name='ESC/Temp'>
+        <description>ESC Temperature</description>
+        <expression>ESC[0].Temp ESC[1].Temp ESC[2].Temp ESC[3].Temp ESC[4].Temp ESC[5].Temp</expression>
+        <expression>ESC[0].Temp ESC[1].Temp ESC[2].Temp ESC[3].Temp</expression>
+        <expression>ESC[0].Temp ESC[1].Temp ESC[2].Temp ESC[6].Temp</expression>
+        <expression>ESC.Temp</expression>
+        <expression>ESC_TELEMETRY_1_TO_4.temperature[0] ESC_TELEMETRY_1_TO_4.temperature[1] ESC_TELEMETRY_1_TO_4.temperature[2] ESC_TELEMETRY_1_TO_4.temperature[3]</expression>
+    </graph>
+    <graph name='ESC/RPM'>
+        <description>ESC RPM</description>
+        <expression>ESC[0].RPM ESC[1].RPM ESC[2].RPM ESC[3].RPM ESC[4].RPM ESC[5].RPM</expression>
+        <expression>ESC[0].RPM ESC[1].RPM ESC[2].RPM ESC[3].RPM</expression>
+        <expression>ESC[0].RPM ESC[1].RPM ESC[2].RPM ESC[6].RPM</expression>
+        <expression>ESC.RPM</expression>
+        <expression>ESC_TELEMETRY_1_TO_4.rpm[0] ESC_TELEMETRY_1_TO_4.rpm[1] ESC_TELEMETRY_1_TO_4.rpm[2] ESC_TELEMETRY_1_TO_4.rpm[3]</expression>
+    </graph>
+    <graph name='ESC/RPM-des-vs-act'>
+        <description>ESC RPM</description>
+        <expression>ESC[0].RPM ESC[1].RPM ESC[2].RPM ESC[3].RPM ESC[4].RPM ESC[5].RPM</expression>
+        <expression>ESC[0].RPM ESC[1].RPM ESC[2].RPM ESC[3].RPM RCOU.C1:2 RCOU.C2:2 RCOU.C3:2 RCOU.C4:2</expression>
+        <expression>ESC[0].RPM ESC[1].RPM ESC[2].RPM ESC[6].RPM</expression>
+        <expression>ESC.RPM</expression>
+    </graph>
+    <graph name='Sensors/PRX/Dist'>
+        <description>PRX distances</description>
+        <expression>PRX.D0 PRX.D45 PRX.D90 PRX.D135 PRX.D180 PRX.D225 PRX.D270 PRX.D315</expression>
+    </graph>
+    <graph name='Sensors/PRX/DistRaw'>
+        <description>PRX distances</description>
+        <expression>PRXR.D0 PRXR.D45 PRXR.D90 PRXR.D135 PRXR.D180 PRXR.D225 PRXR.D270 PRXR.D315</expression>
+    </graph>
+</graphs>
