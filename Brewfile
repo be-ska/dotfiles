@@ -9,6 +9,8 @@ brew "cmake"
 brew "coreutils"
 # Load/unload environment variables based on $PWD
 brew "direnv"
+# Convert text between DOS, UNIX, and Mac formats
+brew "dos2unix"
 # Modern, maintained replacement for ls
 brew "eza"
 # Command-line fuzzy finder written in Go
@@ -33,6 +35,10 @@ brew "node"
 brew "poppler"
 # Search tool like grep and The Silver Searcher
 brew "ripgrep"
+# 7-Zip is a file archiver with a high compression ratio
+brew "sevenzip"
+# Simple TTY terminal I/O application
+brew "tio"
 # Terminal multiplexer
 brew "tmux"
 # Plugin manager for tmux
@@ -59,6 +65,8 @@ cask "claude-code"
 cask "coconutbattery"
 # Client for the Dropbox cloud storage service
 cask "dropbox"
+# Excalidraw client
+cask "excalidrawz"
 # Flight simulator
 cask "flightgear"
 # Pre-built GNU bare-metal toolchain for 32-bit Arm processors
@@ -71,6 +79,8 @@ cask "google-drive"
 cask "iina"
 # Software for Logitech devices
 cask "logi-options+"
+# Control your tools with a few keystrokes
+cask "raycast"
 # Signal analysis for Saleae's devices
 cask "saleae-logic"
 # Music streaming service
@@ -79,4 +89,4 @@ cask "spotify"
 cask "telegram"
 # Open-source BitTorrent client
 cask "transmission"
-uv "mavproxy[cesium,recommended]"
+uv "mavproxy[cesium,recommended]", with: ["matplotlib<3.11", "pymavlink"]

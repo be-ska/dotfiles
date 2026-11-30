@@ -14,6 +14,7 @@ SYMLINKS=(
     "yazi:$HOME/.config/yazi"
     "aerospace:$HOME/.config/aerospace"
     "bin/fgfs:$HOME/.local/bin/fgfs"
+    "mavproxy/mavgraphs.xml:$HOME/.mavproxy/mavgraphs.xml"
 )
 
 echo "Creating symlinks from $SOURCE_DIR..."
