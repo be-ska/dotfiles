@@ -13,6 +13,7 @@ SYMLINKS=(
     "ghostty:$HOME/.config/ghostty"
     "yazi:$HOME/.config/yazi"
     "aerospace:$HOME/.config/aerospace"
+    "rex:$HOME/.config/rex"
     "bin/fgfs:$HOME/.local/bin/fgfs"
     "mavproxy/mavgraphs.xml:$HOME/.mavproxy/mavgraphs.xml"
 )
