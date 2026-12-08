@@ -1,11 +1,6 @@
-# Run tmux at startup in ~/code
-if [[ -z "$TMUX" ]]; then
-    cd code
-    tmux attach || tmux
-fi
-
 ## zsh config
 autoload -U compinit && compinit
+command -v rex >/dev/null && source <(rex completion zsh)
 eval "$(zoxide init zsh)"
 
 # zsh git status
@@ -51,3 +46,19 @@ alias ccc="claude"
 eval "$(direnv hook zsh)"
 
 export STM32CubeMX_PATH=/Applications/STMicroelectronics/STM32CubeMX.app/Contents/Resources
+
+# p4 docker
+px4docker() {
+  local src; src="$(pwd -P)"
+  local cc="${HOME}/.ccache"
+  mkdir -p "${cc}"
+  docker run --rm \
+    --workdir="${src}" \
+    --user="$(id -u):$(id -g)" \
+    --env=HOME=/tmp \
+    --env=CCACHE_DIR="${cc}" \
+    --env=GIT_CONFIG_COUNT=1 --env=GIT_CONFIG_KEY_0=safe.directory --env=GIT_CONFIG_VALUE_0='*' \
+    --volume="${src}:${src}:rw" \
+    --volume="${cc}:${cc}:rw" \
+    px4io/px4-dev:v1.17.0 "$@"
+}
