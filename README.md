@@ -13,6 +13,7 @@ Personal macOS configuration, managed with symlinks.
 | `ghostty/` | Ghostty terminal config and icon | `~/.config/ghostty` |
 | `yazi/` | Yazi file manager keymap, theme and plugins | `~/.config/yazi` |
 | `aerospace/` | AeroSpace tiling window manager | `~/.config/aerospace` |
+| `rex/` | Rex terminal config (`init.lua` key bindings) | `~/.config/rex` |
 | `bin/fgfs` | `fgfs` wrapper for the macOS FlightGear app (for ArduPilot SITL) | `~/.local/bin/fgfs` |
 | `mavproxy/` | MAVProxy graph definitions | `~/.mavproxy/mavgraphs.xml` |
 | `Brewfile` | Homebrew formulae and casks | — |
